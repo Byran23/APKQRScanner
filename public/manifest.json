@@ -1,11 +1,11 @@
 {
   "name": "AttendEase",
   "short_name": "AttendEase",
-  "description": "Attendee Registration &amp; QR Attendance System",
+  "description": "Attendee Registration &amp;amp; QR Attendance System",
   "start_url": "/",
-  "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#2563eb",
+  "display": "fullscreen",
+  "background_color": "#111111",
+  "theme_color": "#000423",
   "icons": [
     {
       "src": "/icon-192.png",
@@ -23,5 +23,7 @@
   "categories": [
     "developer"
   ],
-  "dir": "auto"
+  "dir": "auto",
+  "orientation": "portrait-primary",
+  "lang": "en"
 }
